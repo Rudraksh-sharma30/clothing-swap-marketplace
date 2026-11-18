@@ -1,0 +1,29 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Environment files: secrets (MONGO_URI, JWT_SECRET, CLOUDINARY_*) must NEVER be committed.
+# Ignores .env plus variants such as .env.local / .env.production in every folder,
+# while keeping the blank .env.example templates tracked.
+.env
+.env.*
+!.env.example
+
+# Build prompts / AI-assistant instruction files: never committed.
+# (Patterns match case-insensitively on Windows; the repo holds only code and documentation.)
+BUILD-PROMPT.md
+*PROMPT*.md
+*prompt*.md
+*prompt*.txt
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Local development database (npm run db:local)
+server/.mongo-data/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

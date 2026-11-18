@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "project": "Clothing Exchange & Swap Marketplace",
+    "version": "1.0",
+    "generated": "2026-11-17"
+  },
+  "swapValueCalculatorConfig": {
+    "formula": "itemValue = categoryBaseValue x brandTierMultiplier x conditionFactor",
+    "categoryBaseValues": {
+      "jacket": 1200,
+      "blazer": 1100,
+      "footwear": 1000,
+      "dress": 900,
+      "jeans": 800,
+      "sweater": 700,
+      "hoodie": 600,
+      "kurta": 500,
+      "skirt": 500,
+      "shirt": 400,
+      "tshirt": 400
+    },
+    "brandTiers": {
+      "premium": {
+        "multiplier": 1.5,
+        "brands": [
+          "Levi's",
+          "Nike",
+          "Adidas"
+        ]
+      },
+      "mid": {
+        "multiplier": 1,
+        "brands": [
+          "Zara",
+          "Monte Carlo",
+          "Wrangler",
+          "Allen Solly",
+          "Puma"
+        ]
+      },
+      "budget": {
+        "multiplier": 0.7,
+        "brands": [
+          "H&M",
+          "Forever 21",
+          "Roadster",
+          "Max",
+          "Westside"
+        ]
+      }
+    },
+    "conditionFactors": {
+      "New": 1,
+      "Like New": 0.8,
+      "Good": 0.6,
+      "Fair": 0.4
+    },
+    "verdictThresholds": {
+      "Fair Swap": "value difference \u003C= 10% of higher value",
+      "Slightly Unbalanced": "difference \u003E 10% and \u003C= 30%",
+      "Unbalanced": "difference \u003E 30%"
+    }
+  },
+  "users": [
+    {
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com",
+      "password": "Swap@2026",
+      "phone": "+91 9820011201",
+      "city": "Mumbai",
+      "area": "Andheri West",
+      "isAdmin": false,
+      "bio": "Minimalist wardrobe, swapping instead of shopping since 2025."
+    },
+    {
+      "name": "Sneha Kulkarni",
+      "email": "sneha.kulkarni@example.com",
+      "password": "Swap@2026",
+      "phone": "+91 9820011202",
+      "city": "Mumbai",
+      "area": "Bandra",
+      "isAdmin": false,
+      "bio": "Thrifting enthusiast. Clothes deserve second lives."
+    },
+    {
+      "name": "Rohan Mehta",
+      "email": "rohan.mehta@example.com",
+      "password": "Swap@2026",
+      "phone": "+91 9811011203",
+      "city": "Delhi",
+      "area": "Saket",
+      "isAdmin": false,
+      "bio": "Office wardrobe refresh every season via swaps."
+    },
+    {
+      "name": "Kabir Malhotra",
+      "email": "kabir.malhotra@example.com",
+      "password": "Swap@2026",
+      "phone": "+91 9811011204",
+      "city": "Delhi",
+      "area": "Dwarka",
+      "isAdmin": false,
+      "bio": "Winter clothing hoarder, happy to barter."
+    },
+    {
+      "name": "Priya Deshmukh",
+      "email": "priya.deshmukh@example.com",
+      "password": "Swap@2026",
+      "phone": "+91 9822011205",
+      "city": "Pune",
+      "area": "Kothrud",
+      "isAdmin": false,
+      "bio": "Sustainable fashion student. Zero-waste lifestyle."
+    },
+    {
+      "name": "Ananya Iyer",
+      "email": "ananya.iyer@example.com",
+      "password": "Swap@2026",
+      "phone": "+91 9845011206",
+      "city": "Bengaluru",
+      "area": "Indiranagar",
+      "isAdmin": false,
+      "bio": "Swapping my way to a capsule wardrobe."
+    },
+    {
+      "name": "Vikram Nair",
+      "email": "vikram.nair@example.com",
+      "password": "Swap@2026",
+      "phone": "+91 9845011207",
+      "city": "Bengaluru",
+      "area": "Whitefield",
+      "isAdmin": false,
+      "bio": "Runner. Extra sneakers and tees up for swap."
+    },
+    {
+      "name": "Platform Admin",
+      "email": "admin@swapmarket.example.com",
+      "password": "Admin@2026",
+      "phone": "+91 9820011299",
+      "city": "Mumbai",
+      "area": "Powai",
+      "isAdmin": true,
+      "bio": "Platform administrator account."
+    }
+  ],
+  "listings": [
+    {
+      "id": "L01",
+      "title": "Levi's Classic Trucker Denim Jacket",
+      "clothingType": "jacket",
+      "brand": "Levi's",
+      "size": "M",
+      "gender": "Men",
+      "condition": "Like New",
+      "estimatedSwapValue": 1440,
+      "valueBreakdown": {
+        "base": 1200,
+        "brandMultiplier": 1.5,
+        "conditionFactor": 0.8
+      },
+      "city": "Mumbai",
+      "area": "Andheri West",
+      "ownerEmail": "aarav.sharma@example.com",
+      "status": "Available",
+      "description": "Iconic blue trucker jacket, worn barely a handful of times. No fades or tears."
+    },
+    {
+      "id": "L02",
+      "title": "H&M Oversized Fleece Hoodie",
+      "clothingType": "hoodie",
+      "brand": "H&M",
+      "size": "L",
+      "gender": "Unisex",
+      "condition": "Good",
+      "estimatedSwapValue": 252,
+      "valueBreakdown": {
+        "base": 600,
+        "brandMultiplier": 0.7,
+        "conditionFactor": 0.6
+      },
+      "city": "Mumbai",
+      "area": "Bandra",
+      "ownerEmail": "sneha.kulkarni@example.com",
+      "status": "Available",
+      "description": "Cozy grey hoodie, minor pilling inside, zips and pockets fully functional."
+    },
+    {
+      "id": "L03",
+      "title": "Zara Floral Print Midi Dress",
+      "clothingType": "dress",
+      "brand": "Zara",
+      "size": "S",
+      "gender": "Women",
+      "condition": "Like New",
+      "estimatedSwapValue": 720,
+      "valueBreakdown": {
+        "base": 900,
+        "brandMultiplier": 1,
+        "conditionFactor": 0.8
+      },
+      "city": "Delhi",
+      "area": "Saket",
+      "ownerEmail": "rohan.mehta@example.com",
+      "status": "Available",
+      "description": "Worn once to a wedding. Dry-cleaned, zero defects."
+    },
+    {
+      "id": "L04",
+      "title": "Nike Revolution 5 Running Sneakers",
+      "clothingType": "footwear",
+      "brand": "Nike",
+      "size": "UK 8",
+      "gender": "Men",
+      "condition": "Good",
+      "estimatedSwapValue": 900,
+      "valueBreakdown": {
+        "base": 1000,
+        "brandMultiplier": 1.5,
+        "conditionFactor": 0.6
+      },
+      "city": "Bengaluru",
+      "area": "Whitefield",
+      "ownerEmail": "vikram.nair@example.com",
+      "status": "Available",
+      "description": "Lightly used for 3 months of gym. Soles intact, laces original."
+    },
+    {
+      "id": "L05",
+      "title": "Levi's 511 Slim Fit Jeans",
+      "clothingType": "jeans",
+      "brand": "Levi's",
+      "size": "32W x 32L",
+      "gender": "Men",
+      "condition": "Good",
+      "estimatedSwapValue": 720,
+      "valueBreakdown": {
+        "base": 800,
+        "brandMultiplier": 1.5,
+        "conditionFactor": 0.6
+      },
+      "city": "Bengaluru",
+      "area": "Indiranagar",
+      "ownerEmail": "ananya.iyer@example.com",
+      "status": "Available",
+      "description": "Deep blue slim jeans, natural crease fading only. Fits true to size."
+    },
+    {
+      "id": "L06",
+      "title": "Monte Carlo Pure Wool Sweater",
+      "clothingType": "sweater",
+      "brand": "Monte Carlo",
+      "size": "L",
+      "gender": "Men",
+      "condition": "Like New",
+      "estimatedSwapValue": 560,
+      "valueBreakdown": {
+        "base": 700,
+        "brandMultiplier": 1,
+        "conditionFactor": 0.8
+      },
+      "city": "Delhi",
+      "area": "Dwarka",
+      "ownerEmail": "kabir.malhotra@example.com",
+      "status": "Available",
+      "description": "Charcoal V-neck wool sweater, one winter old, moth-free, no pills."
+    },
+    {
+      "id": "L07",
+      "title": "Zara Checkered Blazer",
+      "clothingType": "blazer",
+      "brand": "Zara",
+      "size": "M",
+      "gender": "Women",
+      "condition": "New",
+      "estimatedSwapValue": 1100,
+      "valueBreakdown": {
+        "base": 1100,
+        "brandMultiplier": 1,
+        "conditionFactor": 1
+      },
+      "city": "Mumbai",
+      "area": "Bandra",
+      "ownerEmail": "sneha.kulkarni@example.com",
+      "status": "Available",
+      "description": "Tag attached, never worn. Beige-brown check, single button."
+    },
+    {
+      "id": "L08",
+      "title": "Forever 21 A-Line Denim Skirt",
+      "clothingType": "skirt",
+      "brand": "Forever 21",
+      "size": "M",
+      "gender": "Women",
+      "condition": "Like New",
+      "estimatedSwapValue": 280,
+      "valueBreakdown": {
+        "base": 500,
+        "brandMultiplier": 0.7,
+        "conditionFactor": 0.8
+      },
+      "city": "Pune",
+      "area": "Kothrud",
+      "ownerEmail": "priya.deshmukh@example.com",
+      "status": "Available",
+      "description": "Mid-length denim skirt, worn twice, stitching perfect."
+    },
+    {
+      "id": "L09",
+      "title": "Nike Dri-FIT Training T-Shirt",
+      "clothingType": "tshirt",
+      "brand": "Nike",
+      "size": "L",
+      "gender": "Men",
+      "condition": "Good",
+      "estimatedSwapValue": 360,
+      "valueBreakdown": {
+        "base": 400,
+        "brandMultiplier": 1.5,
+        "conditionFactor": 0.6
+      },
+      "city": "Bengaluru",
+      "area": "Whitefield",
+      "ownerEmail": "vikram.nair@example.com",
+      "status": "Available",
+      "description": "Grey breathable tee, sweat-wicking still excellent, no logos cracked."
+    },
+    {
+      "id": "L10",
+      "title": "Max Embroidered Cotton Kurta",
+      "clothingType": "kurta",
+      "brand": "Max",
+      "size": "L",
+      "gender": "Men",
+      "condition": "New",
+      "estimatedSwapValue": 350,
+      "valueBreakdown": {
+        "base": 500,
+        "brandMultiplier": 0.7,
+        "conditionFactor": 1
+      },
+      "city": "Delhi",
+      "area": "Dwarka",
+      "ownerEmail": "kabir.malhotra@example.com",
+      "status": "Available",
+      "description": "Unworn beige kurta with subtle thread work. Festive-ready."
+    },
+    {
+      "id": "L11",
+      "title": "Wrangler Regular Straight Jeans",
+      "clothingType": "jeans",
+      "brand": "Wrangler",
+      "size": "34W x 32L",
+      "gender": "Men",
+      "condition": "Good",
+      "estimatedSwapValue": 480,
+      "valueBreakdown": {
+        "base": 800,
+        "brandMultiplier": 1,
+        "conditionFactor": 0.6
+      },
+      "city": "Mumbai",
+      "area": "Andheri West",
+      "ownerEmail": "sneha.kulkarni@example.com",
+      "status": "Available",
+      "description": "Classic straight fit, sturdy denim, crotch and pockets fully intact."
+    },
+    {
+      "id": "L12",
+      "title": "Adidas Essentials Track Jacket",
+      "clothingType": "jacket",
+      "brand": "Adidas",
+      "size": "M",
+      "gender": "Men",
+      "condition": "Like New",
+      "estimatedSwapValue": 1440,
+      "valueBreakdown": {
+        "base": 1200,
+        "brandMultiplier": 1.5,
+        "conditionFactor": 0.8
+      },
+      "city": "Pune",
+      "area": "Kothrud",
+      "ownerEmail": "priya.deshmukh@example.com",
+      "status": "Available",
+      "description": "Navy track jacket with side stripes, worn a few times, spotless."
+    },
+    {
+      "id": "L13",
+      "title": "Roadster Flannel Checked Shirt",
+      "clothingType": "shirt",
+      "brand": "Roadster",
+      "size": "L",
+      "gender": "Men",
+      "condition": "Good",
+      "estimatedSwapValue": 168,
+      "valueBreakdown": {
+        "base": 400,
+        "brandMultiplier": 0.7,
+        "conditionFactor": 0.6
+      },
+      "city": "Bengaluru",
+      "area": "Indiranagar",
+      "ownerEmail": "ananya.iyer@example.com",
+      "status": "Available",
+      "description": "Red-black flannel, soft from washes, all buttons present."
+    },
+    {
+      "id": "L14",
+      "title": "Allen Solly Slim Formal Shirt",
+      "clothingType": "shirt",
+      "brand": "Allen Solly",
+      "size": "M",
+      "gender": "Men",
+      "condition": "New",
+      "estimatedSwapValue": 400,
+      "valueBreakdown": {
+        "base": 400,
+        "brandMultiplier": 1,
+        "conditionFactor": 1
+      },
+      "city": "Delhi",
+      "area": "Saket",
+      "ownerEmail": "rohan.mehta@example.com",
+      "status": "Available",
+      "description": "Sky-blue slim fit, tags on, never worn. Interview-ready."
+    },
+    {
+      "id": "L15",
+      "title": "Zara Satin Wrap Dress",
+      "clothingType": "dress",
+      "brand": "Zara",
+      "size": "M",
+      "gender": "Women",
+      "condition": "Good",
+      "estimatedSwapValue": 540,
+      "valueBreakdown": {
+        "base": 900,
+        "brandMultiplier": 1,
+        "conditionFactor": 0.6
+      },
+      "city": "Mumbai",
+      "area": "Andheri West",
+      "ownerEmail": "aarav.sharma@example.com",
+      "status": "Available",
+      "description": "Emerald satin wrap dress, worn 3-4 times, no snags."
+    },
+    {
+      "id": "L16",
+      "title": "H&M Ribbed Knit Sweater",
+      "clothingType": "sweater",
+      "brand": "H&M",
+      "size": "S",
+      "gender": "Women",
+      "condition": "Fair",
+      "estimatedSwapValue": 196,
+      "valueBreakdown": {
+        "base": 700,
+        "brandMultiplier": 0.7,
+        "conditionFactor": 0.4
+      },
+      "city": "Pune",
+      "area": "Kothrud",
+      "ownerEmail": "priya.deshmukh@example.com",
+      "status": "Available",
+      "description": "Cream knit sweater, visible wash-wear, still fully wearable."
+    },
+    {
+      "id": "L17",
+      "title": "Forever 21 Graphic Print Tee",
+      "clothingType": "tshirt",
+      "brand": "Forever 21",
+      "size": "M",
+      "gender": "Women",
+      "condition": "Like New",
+      "estimatedSwapValue": 224,
+      "valueBreakdown": {
+        "base": 400,
+        "brandMultiplier": 0.7,
+        "conditionFactor": 0.8
+      },
+      "city": "Bengaluru",
+      "area": "Indiranagar",
+      "ownerEmail": "ananya.iyer@example.com",
+      "status": "Available",
+      "description": "White tee with retro band print, worn once, print intact."
+    },
+    {
+      "id": "L18",
+      "title": "Monte Carlo Fleece-Lined Jacket",
+      "clothingType": "jacket",
+      "brand": "Monte Carlo",
+      "size": "XL",
+      "gender": "Men",
+      "condition": "Good",
+      "estimatedSwapValue": 720,
+      "valueBreakdown": {
+        "base": 1200,
+        "brandMultiplier": 1,
+        "conditionFactor": 0.6
+      },
+      "city": "Delhi",
+      "area": "Dwarka",
+      "ownerEmail": "kabir.malhotra@example.com",
+      "status": "Available",
+      "description": "Olive winter jacket, fleece lining soft, zipper smooth."
+    }
+  ],
+  "sampleSwapRequests": [
+    {
+      "id": "SR01",
+      "fromUserEmail": "ananya.iyer@example.com",
+      "toUserEmail": "aarav.sharma@example.com",
+      "offeredItemId": "L05",
+      "requestedItemId": "L15",
+      "status": "Completed",
+      "verdict": "Slightly Unbalanced",
+      "verdictDetail": "720 vs 540 = 25.0% difference",
+      "history": "Negotiated in chat: Ananya added a scarf to balance value, then both confirmed and exchanged by courier."
+    },
+    {
+      "id": "SR02",
+      "fromUserEmail": "vikram.nair@example.com",
+      "toUserEmail": "rohan.mehta@example.com",
+      "offeredItemId": "L09",
+      "requestedItemId": "L14",
+      "status": "Completed",
+      "verdict": "Fair Swap",
+      "verdictDetail": "360 vs 400 = 10.0% difference",
+      "history": "Both values matched within fairness range, swap confirmed on first chat."
+    },
+    {
+      "id": "SR03",
+      "fromUserEmail": "sneha.kulkarni@example.com",
+      "toUserEmail": "priya.deshmukh@example.com",
+      "offeredItemId": "L02",
+      "requestedItemId": "L16",
+      "status": "Pending",
+      "verdict": "Slightly Unbalanced",
+      "verdictDetail": "252 vs 196 = 22.2% difference",
+      "history": "Awaiting Priya's response; Sneha has offered to hand-deliver within Mumbai-Pune."
+    }
+  ]
+}

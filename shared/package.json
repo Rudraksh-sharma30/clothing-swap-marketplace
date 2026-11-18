@@ -1,0 +1,7 @@
+{
+  "name": "swap-market-shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pure utilities shared by /server and /client (swap value calculator)."
+}
